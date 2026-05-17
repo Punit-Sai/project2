@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+
+  <h2>Calculator</h2>
+
+  <input type="text" id="display" placeholder="Enter like 2+3*4">
+
+  <div class="buttons">
+
+    <button onclick="add('+')">+</button>
+    <button onclick="add('-')">-</button>
+    <button onclick="add('*')">*</button>
+    <button onclick="add('/')">/</button>
+
+    <button onclick="clearAll()">C</button>
+    <button onclick="calculate()">=</button>
+
+  </div>
+
+  <p id="result"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
